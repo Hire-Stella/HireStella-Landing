@@ -347,12 +347,12 @@ const TILES: { key: Kind; label: string; value: number; before: number; spark: n
 ];
 
 const FEED: { time: string; label: string; kind: Kind }[] = [
-  { time: '22:14', label: 'Enquiry received · Website', kind: 'enquiry' },
-  { time: '22:14', label: 'Front Desk responded', kind: 'enquiry' },
-  { time: '22:15', label: 'Stella routed to Booking', kind: 'booking' },
-  { time: '22:16', label: 'Booking created', kind: 'booking' },
-  { time: '22:16', label: 'Human handoff opened', kind: 'handoff' },
-  { time: '08:02', label: 'Follow-up scheduled', kind: 'followup' },
+  { time: '11:04 pm', label: 'Enquiry received · Website', kind: 'enquiry' },
+  { time: '11:04 pm', label: 'Front Desk responded', kind: 'enquiry' },
+  { time: '11:05 pm', label: 'Stella routed to Booking', kind: 'booking' },
+  { time: '11:06 pm', label: 'Booking created', kind: 'booking' },
+  { time: '11:06 pm', label: 'Human handoff opened', kind: 'handoff' },
+  { time: '8:02 am', label: 'Follow-up scheduled', kind: 'followup' },
 ];
 
 /** A sparkline. Small enough that only the shape and the last point read. */

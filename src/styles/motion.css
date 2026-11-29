@@ -479,7 +479,9 @@
 /* Analysis: bars rise, a scan passes, one bar is the bottleneck */
 .fx-bars {
   position: absolute;
-  inset: 20px 22px 14px;
+  /* The top inset clears the Bottleneck found tag: the hot bar at 92% used
+     to rise straight through it. */
+  inset: 40px 22px 14px;
   display: flex;
   align-items: flex-end;
   gap: 8px;
@@ -538,6 +540,7 @@
 }
 .fx-tag {
   position: absolute;
+  z-index: 2;
   top: 10px;
   right: 12px;
   padding: 3px 9px;
@@ -548,7 +551,8 @@
   text-transform: uppercase;
   color: var(--sig-ink, var(--sig));
   border: 1px solid rgba(255, 98, 0, 0.35);
-  background: rgba(255, 98, 0, 0.08);
+  /* Opaque, so the tall bar and the scan beam never show through the label. */
+  background: linear-gradient(rgba(255, 98, 0, 0.1), rgba(255, 98, 0, 0.1)), var(--solid-b, #141a3d);
   opacity: 0;
   transform: translateY(-4px);
   transition: all 900ms var(--e-out) 2400ms;

@@ -657,8 +657,16 @@ a.al-opt {
 
 @media (max-width: 620px) {
   .al {
-    right: 14px;
-    bottom: 14px;
+    right: 10px;
+    bottom: 10px;
+  }
+  /* 48px still meets the touch target and covers less of the copy below it. */
+  .al-sym {
+    width: 48px;
+    height: 48px;
+  }
+  .al-sym-face img {
+    width: 22px;
   }
   .sw,
   .invite,

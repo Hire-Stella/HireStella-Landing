@@ -27,8 +27,8 @@ const JOURNEY: Step[] = [
   { when: 'Next day', role: 'Follow-up', title: 'No lead gets forgotten', body: 'Follow-up sends a permitted reminder, or asks for missing details, within your contact rules.' },
   { when: 'Before the visit', role: 'Voice', title: 'A smoother arrival', body: 'A call or message reminds the customer of the visit, with an easy way to reschedule.' },
   { when: 'After the visit', role: 'Admin', title: 'Information stays connected', body: 'Admin updates the records or prepares a summary, flagging anything sensitive for your staff.' },
-  { when: 'Later', role: 'Marketing', title: 'A reason to come back', body: 'An approved message asks how it went or invites a relevant next booking, subject to consent.' },
-  { when: 'Next morning', role: 'Stella', title: 'The owner sees the picture', body: 'Stella summarises activity, progress and handoffs, so you can focus on the decisions that need you.' },
+  { when: 'A week later', role: 'Marketing', title: 'A reason to come back', body: 'An approved message asks how it went or invites a relevant next booking, subject to consent.' },
+  { when: 'Every morning', role: 'Stella', title: 'The owner sees the picture', body: 'Stella summarises activity, progress and handoffs, so you can focus on the decisions that need you.' },
 ];
 
 /* The small artefact beside each step. Plain markup, so it reads without motion. */
